@@ -1,5 +1,6 @@
 {
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "npmScope": "nestjs-microservice-with-grpc",
   "defaultBase": "master",
   "namedInputs": {
     "default": ["{projectRoot}/**/*", "sharedGlobals"],
@@ -44,11 +45,13 @@
   "targetDefaults": {
     "build": {
       "options": {
-        "assets":[{
-          "glob":"*.proto",
-          "input":"proto",
-          "output":"proto"
-        }]
+        "assets": [
+          {
+            "glob": "*.proto",
+            "input": "proto",
+            "output": "proto"
+          }
+        ]
       }
     }
   }

@@ -1,4 +1,4 @@
-import { PRODUCTS_PACKAGE_NAME } from './../../../types/proto/products';
+import { PRODUCTS_PACKAGE_NAME } from '@nestjs-microservice-with-grpc/types/proto/products';
 /**
  * This is not a production server yet!
  * This is only a minimal backend to get started.

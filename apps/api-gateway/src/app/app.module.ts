@@ -1,4 +1,4 @@
-import { PRODUCTS_PACKAGE_NAME } from './../../../../types/proto/products';
+import { PRODUCTS_PACKAGE_NAME } from '@nestjs-microservice-with-grpc/types/proto/products';
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
